@@ -1,0 +1,4 @@
+figure: F3
+source: results/robustness/E1.3_erasure_pattern/metrics.json
+snr_db: 6.0
+draws: 10

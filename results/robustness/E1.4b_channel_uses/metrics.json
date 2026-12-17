@@ -1,0 +1,190 @@
+{
+ "channel_uses": {
+  "MSL": {
+   "textc": {
+    "1": 16,
+    "2": 32,
+    "3": 64,
+    "4": 128,
+    "5": 256,
+    "6": 512,
+    "7": 1024
+   },
+   "msa": {
+    "1": 12,
+    "2": 24,
+    "3": 48,
+    "4": 96,
+    "5": 192,
+    "6": 384,
+    "7": 768
+   },
+   "imgc": {
+    "1": 16,
+    "2": 32,
+    "3": 64,
+    "4": 128,
+    "5": 256,
+    "6": 512,
+    "7": 1024
+   },
+   "textr": {
+    "1": 16,
+    "2": 32,
+    "3": 64,
+    "4": 128,
+    "5": 256,
+    "6": 512,
+    "7": 1024
+   },
+   "imgr": {
+    "1": 16,
+    "2": 32,
+    "3": 64,
+    "4": 128,
+    "5": 256,
+    "6": 512,
+    "7": 1024
+   },
+   "vqa": {
+    "1": 32,
+    "2": 64,
+    "3": 128,
+    "4": 256,
+    "5": 512,
+    "6": 1024,
+    "7": 2048
+   }
+  },
+  "DeepSC": {
+   "textr": {
+    "1": 256
+   }
+  },
+  "MU-SC": {
+   "vqa": {
+    "1": 16
+   }
+  },
+  "VQ-VAE-SC": {
+   "imgc": {
+    "1": 512
+   },
+   "imgr": {
+    "1": 512
+   }
+  },
+  "U-DeepSC": {
+   "textc": {
+    "1": 8
+   },
+   "msa": {
+    "1": 24
+   },
+   "imgc": {
+    "1": 8
+   },
+   "textr": {
+    "1": 256
+   },
+   "imgr": {
+    "1": 512
+   },
+   "vqa": {
+    "1": 16
+   }
+  },
+  "SSCC": {
+   "textc": {
+    "1": 2048
+   },
+   "msa": {
+    "1": 1048576
+   },
+   "imgc": {
+    "1": 16384
+   },
+   "textr": {
+    "1": 2048
+   },
+   "imgr": {
+    "1": 16384
+   },
+   "vqa": {
+    "1": 65536
+   }
+  }
+ },
+ "summary": {
+  "msl_full_span_cls_vqa": [
+   768,
+   2048
+  ],
+  "udeepsc_span_cls_vqa": [
+   8,
+   24
+  ],
+  "msl_full_over_udeepsc": {
+   "textc": 128.0,
+   "msa": 32.0,
+   "imgc": 128.0,
+   "textr": 4.0,
+   "imgr": 2.0,
+   "vqa": 128.0
+  },
+  "sscc_over_msl_full": {
+   "textc": 2.0,
+   "msa": 1365.3333333333333,
+   "imgc": 16.0,
+   "textr": 2.0,
+   "imgr": 16.0,
+   "vqa": 32.0
+  },
+  "msl_first_segment": {
+   "textc": 16,
+   "msa": 12,
+   "imgc": 16,
+   "textr": 16,
+   "imgr": 16,
+   "vqa": 32
+  }
+ },
+ "sources": {
+  "MSL": {
+   "textc": "runs/msl/msl_textc/best.pt",
+   "msa": "runs/msl/msl_msa/best.pt",
+   "imgc": "runs/msl/msl_imgc/best.pt",
+   "textr": "runs/msl/msl_textr/best.pt",
+   "imgr": "runs/msl/msl_imgr/best.pt",
+   "vqa": "runs/msl/msl_vqa/best.pt"
+  },
+  "DeepSC": {
+   "textr": "architecture only (checkpoint missing), Europarl data"
+  },
+  "MU-SC": {
+   "vqa": "runs/musc/musc_vqa/best.pt"
+  },
+  "VQ-VAE-SC": {
+   "imgc": "runs/vqvae/vqvae_imgc/best.pt",
+   "imgr": "runs/vqvae/vqvae_imgr/best.pt"
+  },
+  "U-DeepSC": {
+   "textc": "runs/udeepsc/udeepsc_textc/best.pt",
+   "msa": "runs/udeepsc/udeepsc_msa/best.pt",
+   "imgc": "runs/udeepsc/udeepsc_imgc/best.pt",
+   "textr": "architecture only (checkpoint missing), Europarl data",
+   "imgr": "runs/udeepsc/udeepsc_imgr/best.pt",
+   "vqa": "runs/udeepsc/udeepsc_vqa/best.pt"
+  },
+  "SSCC": {
+   "textc": "results/robustness/raw/SSCC_textc/metrics.json",
+   "msa": "results/robustness/raw/SSCC_msa/metrics.json",
+   "imgc": "results/robustness/raw/SSCC_imgc/metrics.json",
+   "textr": "results/robustness/raw/SSCC_textr/metrics.json",
+   "imgr": "results/robustness/raw/SSCC_imgr/metrics.json",
+   "vqa": "results/robustness/raw/SSCC_vqa/metrics.json"
+  }
+ },
+ "cpu_hours": 0.010236984491348267,
+ "gpu_hours": 0.0
+}

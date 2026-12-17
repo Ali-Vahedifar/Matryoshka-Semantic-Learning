@@ -1,0 +1,13 @@
+targets: {'imgc': 0.321, 'textc': 0.753, 'msa': 0.743, 'vqa': 0.412, 'imgr': 20.0}
+[cell] rayleigh-item, 10 users/cell, grant every 100 ms, whole PRBs
+  imgc  (target 32.1%): max rate/user  MSL   244800  U-DeepSC    19745 img/s | bandwidth/user @30 img/s  MSL    2.0  U-DeepSC    4.9 kHz | coverage  MSL 100%  U-DeepSC 98%
+  textc (target 75.3%): max rate/user  MSL    75280  U-DeepSC    65250 img/s | bandwidth/user @30 img/s  MSL    2.6  U-DeepSC    2.6 kHz | coverage  MSL 99%  U-DeepSC 98%
+  msa   (target 74.3%): max rate/user  MSL   102655  U-DeepSC    10675 img/s | bandwidth/user @30 img/s  MSL    2.3  U-DeepSC    7.6 kHz | coverage  MSL 100%  U-DeepSC 98%
+  vqa   (target 41.2%): max rate/user  MSL    12645  U-DeepSC     6270 img/s | bandwidth/user @30 img/s  MSL    7.4  U-DeepSC   12.1 kHz | coverage  MSL 100%  U-DeepSC 98%
+  imgr  (target 20 dB): max rate/user  MSL     4200  U-DeepSC     1690 img/s | bandwidth/user @30 img/s  MSL   21.7  U-DeepSC   50.7 kHz | coverage  MSL 100%  U-DeepSC 100%
+  share left for broadband,   5 imgr users: MSL  99.5%  U-DeepSC  98.9%
+  share left for broadband,  10 imgr users: MSL  99.1%  U-DeepSC  97.8%
+  share left for broadband,  20 imgr users: MSL  98.0%  U-DeepSC  95.3%
+  share left for broadband,  50 imgr users: MSL  95.1%  U-DeepSC  88.4%
+  share left for broadband, 100 imgr users: MSL  90.0%  U-DeepSC  76.3%
+  share left for broadband, 200 imgr users: MSL  80.0%  U-DeepSC  52.7%

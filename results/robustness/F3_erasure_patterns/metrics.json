@@ -1,0 +1,374 @@
+{
+ "textc": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 74.69439515249312,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 60.25622796955973,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 60.25622796955973,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "U-DeepSC": {
+   "iid": {
+    "retention_pct": 99.28456672567508,
+    "lost_fraction": 0.503526376146789
+   },
+   "burst": {
+    "retention_pct": 99.50357689620569,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 99.50357697278926,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.99999982594643,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 99.65728976104782,
+    "lost_fraction": 0.5027469180045872
+   },
+   "burst": {
+    "retention_pct": 99.01470822302497,
+    "lost_fraction": 0.8336600487385322
+   },
+   "tail": {
+    "retention_pct": 99.90004279817416,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.99999985701015,
+    "lost_fraction": 0.015625
+   }
+  }
+ },
+ "msa": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 82.61458375830527,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 72.69529719095797,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 72.69529719095797,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "U-DeepSC": {
+   "iid": {
+    "retention_pct": 92.56201856906107,
+    "lost_fraction": 0.5026507834299205
+   },
+   "burst": {
+    "retention_pct": 88.43971768563806,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 100.20830939524413,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.10399446260487,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 99.84460815432755,
+    "lost_fraction": 0.5004088173559433
+   },
+   "burst": {
+    "retention_pct": 99.26842436146434,
+    "lost_fraction": 0.8335872102382484
+   },
+   "tail": {
+    "retention_pct": 100.30854118175445,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.05452184546759,
+    "lost_fraction": 0.015625
+   }
+  }
+ },
+ "imgc": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 43.235915998799086,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 10.849045985843965,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 10.849045985843965,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "VQ-VAE-SC": {
+   "iid": {
+    "retention_pct": 64.12124711316399,
+    "lost_fraction": 0.5013775
+   },
+   "burst": {
+    "retention_pct": 59.102771362586616,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 65.36951501154738,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 98.54503464203233,
+    "lost_fraction": 0.125
+   }
+  },
+  "U-DeepSC": {
+   "iid": {
+    "retention_pct": 87.27366787377133,
+    "lost_fraction": 0.5013775
+   },
+   "burst": {
+    "retention_pct": 86.95929006327349,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 80.95427593616934,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 98.97926698237094,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 99.30634729518069,
+    "lost_fraction": 0.5000604687499999
+   },
+   "burst": {
+    "retention_pct": 97.16998220583693,
+    "lost_fraction": 0.833099375
+   },
+   "tail": {
+    "retention_pct": 100.03729315617309,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.98508273753076,
+    "lost_fraction": 0.015625
+   }
+  }
+ },
+ "textr": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 36.328125,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 0.0,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 0.0,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 82.8639286325346,
+    "lost_fraction": 0.5019723074776785
+   },
+   "burst": {
+    "retention_pct": 62.580624033843,
+    "lost_fraction": 0.8335780552455357
+   },
+   "tail": {
+    "retention_pct": 94.32079392518459,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.13209471202717,
+    "lost_fraction": 0.015625
+   }
+  }
+ },
+ "imgr": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 58.34500381228044,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 34.578656294133694,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 34.578656294133694,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "VQ-VAE-SC": {
+   "iid": {
+    "retention_pct": 78.36847180913556,
+    "lost_fraction": 0.5013775
+   },
+   "burst": {
+    "retention_pct": 76.8425938400455,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 71.10437874381878,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 83.32542944300232,
+    "lost_fraction": 0.125
+   }
+  },
+  "U-DeepSC": {
+   "iid": {
+    "retention_pct": 66.91467067298132,
+    "lost_fraction": 0.5013775
+   },
+   "burst": {
+    "retention_pct": 66.3475686947739,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 66.37987191812267,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 87.51636901817696,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 97.74715279883912,
+    "lost_fraction": 0.5000604687499999
+   },
+   "burst": {
+    "retention_pct": 94.5361788167434,
+    "lost_fraction": 0.833099375
+   },
+   "tail": {
+    "retention_pct": 99.71300755040346,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.9463294694887,
+    "lost_fraction": 0.015625
+   }
+  }
+ },
+ "vqa": {
+  "SSCC": {
+   "iid": {
+    "retention_pct": 66.91190698992165,
+    "lost_fraction": 0.5
+   },
+   "burst": {
+    "retention_pct": 48.03342447496897,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 48.03342447496897,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 100.0,
+    "lost_fraction": 0.125
+   }
+  },
+  "MU-SC": {
+   "iid": {
+    "retention_pct": 87.27060204001916,
+    "lost_fraction": 0.5000691612939343
+   },
+   "burst": {
+    "retention_pct": 83.56004960908288,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 63.53244695654742,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.79114406615979,
+    "lost_fraction": 0.125
+   }
+  },
+  "U-DeepSC": {
+   "iid": {
+    "retention_pct": 94.29332873372206,
+    "lost_fraction": 0.5000691612939343
+   },
+   "burst": {
+    "retention_pct": 89.91127155915956,
+    "lost_fraction": 0.5
+   },
+   "tail": {
+    "retention_pct": 68.64740132803445,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.95830653637128,
+    "lost_fraction": 0.125
+   }
+  },
+  "MSL": {
+   "iid": {
+    "retention_pct": 98.59558028353203,
+    "lost_fraction": 0.500145130834974
+   },
+   "burst": {
+    "retention_pct": 96.81853195676095,
+    "lost_fraction": 0.8335123790552078
+   },
+   "tail": {
+    "retention_pct": 99.55320178586709,
+    "lost_fraction": 0.5
+   },
+   "first": {
+    "retention_pct": 99.97678842192076,
+    "lost_fraction": 0.015625
+   }
+  }
+ }
+}

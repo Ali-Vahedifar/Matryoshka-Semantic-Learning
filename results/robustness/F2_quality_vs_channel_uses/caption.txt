@@ -1,0 +1,1 @@
+Task quality against message length in channel uses (log scale) under AWGN at 12 dB (filled markers) and -4 dB (open markers): MSL is one line through its seven prefixes, each baseline one point at its fixed message size (SSCC at its source-coding budget); no checkpoint for DeepSC text rec., U-DeepSC text rec.

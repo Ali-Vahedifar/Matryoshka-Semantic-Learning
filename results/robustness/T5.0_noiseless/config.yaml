@@ -1,0 +1,16 @@
+experiment: T5.0
+snr_db: 200.0
+pairs:
+- - MSL
+  - imgr
+- - U-DeepSC
+  - imgr
+- - VQ-VAE-SC
+  - imgr
+- - MSL
+  - textr
+draws: 10
+selection: Tier 1 checkpoints (best 12 dB epoch on the TEST split)
+env:
+  torch: 2.8.0+cu128
+  gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition

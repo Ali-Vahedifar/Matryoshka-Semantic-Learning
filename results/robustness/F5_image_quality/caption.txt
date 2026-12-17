@@ -1,0 +1,1 @@
+Image-reconstruction quality beyond PSNR on CIFAR-10 at 12 dB, -4 dB and 6 dB with half the message erased: PSNR, SSIM, MS-SSIM (3 scales) and the accuracy of a fixed CIFAR-10 classifier on the reconstructions (dashed: 94.1% on the original images), mean and standard deviation over 10 draws (SSCC: threshold-model expectation over its seeds).

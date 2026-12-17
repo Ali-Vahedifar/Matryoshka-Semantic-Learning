@@ -1,0 +1,47 @@
+experiment: E1.8
+conditions:
+- awgn|-4
+- awgn|6
+- awgn|12
+- erase|0.5
+ssim: 11x11 Gaussian, sigma 1.5
+ms_ssim: 3 scales, 7x7 Gaussian sigma 1.5, weights (0.0448, 0.2856, 0.3001) renormalised
+  (5-scale MS-SSIM is undefined on 32x32 images)
+classifier: runs/sscc_receiver/clean_imgc/best.pt
+bert: bert-base-uncased, mean of second-to-last layer, cosine
+draws: 10
+sources:
+  SSCC_imgr:
+    metrics: results/robustness/raw/SSCC_imgr/metrics.json
+    log: results/robustness/raw/SSCC_imgr/run.log
+    checkpoint:
+    - runs/sscc/sscc_imgr.json
+    - runs/sscc_s1/sscc_imgr.json
+    - runs/sscc_s2/sscc_imgr.json
+    gpu_hours: 0.0007622989791410941
+  SSCC_textr:
+    metrics: results/robustness/raw/SSCC_textr/metrics.json
+    log: results/robustness/raw/SSCC_textr/run.log
+    checkpoint:
+    - runs/sscc/sscc_textr.json
+    gpu_hours: 0.0007622744418956615
+  VQ-VAE-SC_imgr:
+    metrics: results/robustness/raw/VQ-VAE-SC_imgr/metrics.json
+    log: results/robustness/raw/VQ-VAE-SC_imgr/run.log
+    checkpoint: runs/vqvae/vqvae_imgr/best.pt
+    gpu_hours: 0.10312644289599525
+  U-DeepSC_imgr:
+    metrics: results/robustness/raw/U-DeepSC_imgr/metrics.json
+    log: results/robustness/raw/U-DeepSC_imgr/run.log
+    checkpoint: runs/udeepsc/udeepsc_imgr/best.pt
+    gpu_hours: 0.3661056928502189
+  MSL_imgr:
+    metrics: results/robustness/raw/MSL_imgr/metrics.json
+    log: results/robustness/raw/MSL_imgr/run.log
+    checkpoint: runs/msl/msl_imgr/best.pt
+    gpu_hours: 0.1351111016670863
+  MSL_textr:
+    metrics: results/robustness/raw/MSL_textr/metrics.json
+    log: results/robustness/raw/MSL_textr/run.log
+    checkpoint: runs/msl/msl_textr/best.pt
+    gpu_hours: 0.6696789830260806

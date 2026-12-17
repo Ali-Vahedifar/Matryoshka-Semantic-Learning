@@ -1,0 +1,10 @@
+experiment: raw
+method: SSCC
+task: vqa
+model: threshold link of baselines/sscc/link.py; per-seed clean/outage scores from runs/sscc*
+seed_files:
+- runs/sscc/sscc_vqa.json
+- runs/sscc_s1/sscc_vqa.json
+- runs/sscc_s2/sscc_vqa.json
+threshold_db: 1.1988163428662226
+k_max: 3

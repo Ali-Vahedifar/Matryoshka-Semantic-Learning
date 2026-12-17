@@ -1,0 +1,1 @@
+fig_rayleigh.pdf: Task quality (accuracy, BLEU or PSNR) versus average SNR under Rayleigh block fading with one fade per message, coherent detection and no channel knowledge at the transmitter, full message.

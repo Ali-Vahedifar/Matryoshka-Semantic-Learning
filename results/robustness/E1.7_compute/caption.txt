@@ -1,0 +1,1 @@
+fig_flops_vs_prefix.pdf: MSL floating-point operations per item (millions, log scale) of the encoder, the receiver's segment restorer and the task head versus the number of transmitted segments m, batch size one.

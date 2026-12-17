@@ -1,0 +1,1 @@
+fig_quality_vs_prefix.pdf: MSL task quality (accuracy, BLEU or PSNR) versus the number of received segments m at 6 dB and 12 dB AWGN, mean of ten noise draws.

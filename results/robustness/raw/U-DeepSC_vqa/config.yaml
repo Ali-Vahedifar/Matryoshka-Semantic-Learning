@@ -1,0 +1,63 @@
+experiment: raw
+method: U-DeepSC
+task: vqa
+checkpoint: runs/udeepsc/udeepsc_vqa/best.pt
+checkpoint_epoch: 12
+selection: best 12 dB epoch on the TEST split (existing checkpoint)
+draws: 10
+seed: 1234
+snrs:
+- -4.0
+- -2.0
+- 0.0
+- 2.0
+- 4.0
+- 6.0
+- 8.0
+- 10.0
+- 12.0
+eps:
+- 0.0
+- 0.1
+- 0.2
+- 0.3
+- 0.4
+- 0.5
+- 0.6
+- 0.7
+blocks_baselines: 8
+bleu_batches: null
+max_batches: null
+conditions:
+- awgn|-4
+- awgn|-2
+- awgn|0
+- awgn|2
+- awgn|4
+- awgn|6
+- awgn|8
+- awgn|10
+- awgn|12
+- rayleigh|-4
+- rayleigh|-2
+- rayleigh|0
+- rayleigh|2
+- rayleigh|4
+- rayleigh|6
+- rayleigh|8
+- rayleigh|10
+- rayleigh|12
+- erase|0
+- erase|0.1
+- erase|0.2
+- erase|0.3
+- erase|0.4
+- erase|0.5
+- erase|0.6
+- erase|0.7
+- pattern|burst
+- pattern|tail
+- pattern|first
+env:
+  torch: 2.8.0+cu128
+  gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition

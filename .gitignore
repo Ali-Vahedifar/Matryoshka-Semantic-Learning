@@ -1,0 +1,17 @@
+# data, trained weights and run folders stay local
+/data/
+/runs/
+/figures/
+*.pt
+*.pth
+*.pkl
+hyps.json
+*.log
+!results/fiveg/cell.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+.env

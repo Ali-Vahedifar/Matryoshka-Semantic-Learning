@@ -1,0 +1,12 @@
+script: experiments/robustness/arch_table.py
+checkpoints:
+  textc: runs/msl/msl_textc/best.pt
+  msa: runs/msl/msl_msa/best.pt
+  imgc: runs/msl/msl_imgc/best.pt
+  textr: runs/msl/msl_textr/best.pt
+  imgr: runs/msl/msl_imgr/best.pt
+  vqa: runs/msl/msl_vqa/best.pt
+device: cpu
+training: false
+note: Table I checkpoints (best.pt, G=7); parameter counts from the loaded models;
+  channel uses cross-checked against results/robustness/E1.7_compute.

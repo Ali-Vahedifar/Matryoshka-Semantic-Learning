@@ -1,0 +1,23 @@
+% E1.1: segment erasure at 6 dB, Table I erasure-block layout: per task `all & 50% erasure`.
+% MSL: each of its 7 segments lost w.p. 0.5; baselines: 8 equal contiguous blocks, each lost w.p. 0.5.
+% mean \pm sd over 10 draws of noise and erasures (SSCC: over its seeds, threshold-model expectation).
+DeepSC
+& {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & -- & -- & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} \\
+MU-SC
+& {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & \ms{39.8}{0.0} & \ms{34.8}{0.0} \\
+VQ-VAE-SC
+& {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & \ms{86.6}{0.0} & \ms{55.5}{0.4} & {\ding{55}} & {\ding{55}} & \ms{22.05}{0.00} & \ms{17.28}{0.03} & {\ding{55}} & {\ding{55}} \\
+Conventional (SSCC)$^{\dagger}$
+& \ours{\ms{81.5}{0.5}} & \ms{60.8}{0.2} & \ms{82.9}{0.9} & \ms{68.5}{5.1} & \ms{92.2}{0.2} & \ms{39.9}{0.1} & \ours{1.000} & 0.363 & \ours{\ms{36.15}{0.00}} & \ours{\ms{21.09}{0.00}} & \ours{\ms{49.9}{0.1}} & \ms{33.4}{0.0} \\
+U-DeepSC
+& \ms{78.5}{0.4} & \ms{78.0}{0.4} & \ms{82.2}{0.2} & \ms{76.1}{0.6} & \ms{50.3}{0.2} & \ms{43.9}{0.5} & -- & -- & \ms{23.68}{0.00} & \ms{15.85}{0.03} & \ms{32.6}{0.0} & \ms{30.8}{0.0} \\
+MSL (ours)
+& \ms{80.3}{0.2} & \ours{\ms{80.0}{0.4}} & \ours{\ms{83.8}{0.2}} & \ours{\ms{83.6}{0.2}} & \ours{\ms{93.9}{0.0}} & \ours{\ms{93.2}{0.1}} & \ms{0.627}{0.004} & \ours{\ms{0.520}{0.005}} & \ms{19.95}{0.00} & \ms{19.50}{0.01} & \ms{46.3}{0.0} & \ours{\ms{45.6}{0.0}} \\
+
+% retention = score under 50% erasure / full delivery, 6 dB AWGN (ratio of 10-draw means)
+DeepSC & {\ding{55}} & {\ding{55}} & {\ding{55}} & -- & {\ding{55}} & {\ding{55}} \\
+MU-SC & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & {\ding{55}} & 87.3 \\
+VQ-VAE-SC & {\ding{55}} & {\ding{55}} & 64.1 & {\ding{55}} & 78.4 & {\ding{55}} \\
+SSCC & 74.7 & 82.6 & 43.2 & 36.3 & 58.3 & 66.9 \\
+U-DeepSC & 99.3 & 92.6 & 87.3 & -- & 66.9 & 94.3 \\
+MSL & 99.7 & 99.8 & 99.3 & 82.9 & 97.7 & 98.6 \\

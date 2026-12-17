@@ -1,0 +1,31 @@
+% E1.4: MSL at the smallest prefix m* whose channel uses >= U-DeepSC's message; AWGN, 10 draws
+% task & U-DeepSC cu & m* & MSL cu(m*) & MSL(m*) -4 dB & MSL(m*) 12 dB & U-DeepSC -4 & U-DeepSC 12 & MSL full -4 & MSL full 12 \\
+Text Cls. & 8 & 1 & 16 & \ms{79.9}{0.7} & \ms{80.7}{0.2} & \ms{77.4}{0.7} & \ms{78.5}{0.1} & \ms{80.2}{0.5} & \ms{80.5}{0.1} \\
+Video Sent. & 24 & 2 & 24 & \ms{81.8}{0.3} & \ms{84.1}{0.2} & \ms{80.2}{0.4} & \ms{82.3}{0.3} & \ms{83.5}{0.2} & \ms{83.7}{0.1} \\
+Image Cls. & 8 & 1 & 16 & \ms{88.9}{0.2} & \ms{93.7}{0.1} & \ms{39.2}{0.4} & \ms{50.7}{0.2} & \ms{93.7}{0.1} & \ms{93.8}{0.0} \\
+Text Rec. & 256 & 5 & 256 & \ms{0.238}{0.005} & \ms{0.541}{0.003} & -- & -- & \ms{0.486}{0.004} & \ms{0.644}{0.003} \\
+Image Rec. & 512 & 6 & 512 & \ms{18.77}{0.00} & \ms{19.97}{0.00} & \ms{19.03}{0.01} & \ms{24.52}{0.00} & \ms{19.28}{0.00} & \ms{20.01}{0.00} \\
+VQA & 16 & 1 & 32 & \ms{39.1}{0.1} & \ms{45.4}{0.0} & \ms{31.0}{0.0} & \ms{32.7}{0.0} & \ms{45.4}{0.1} & \ms{46.4}{0.0} \\
+% channel uses per method (MSL: m = 1..7)
+% SSCC textc: 1:2048
+% SSCC msa: 1:1048576
+% SSCC imgc: 1:16384
+% SSCC textr: 1:2048
+% SSCC imgr: 1:16384
+% SSCC vqa: 1:65536
+% DeepSC textr: 1:256, source:DeepSC/deepsc_text.py: max_len 32 x symbol_dim 16 / 2
+% MU-SC vqa: 1:16
+% VQ-VAE-SC imgc: 1:512
+% VQ-VAE-SC imgr: 1:512
+% U-DeepSC textc: 1:8
+% U-DeepSC msa: 1:24
+% U-DeepSC imgc: 1:8
+% U-DeepSC imgr: 1:512
+% U-DeepSC vqa: 1:16
+% U-DeepSC textr: 1:256, source:UDeepSC/udeepsc_tasks.py: 32 tokens x 16 / 2
+% MSL textc: 1:16, 2:32, 3:64, 4:128, 5:256, 6:512, 7:1024
+% MSL msa: 1:12, 2:24, 3:48, 4:96, 5:192, 6:384, 7:768
+% MSL imgc: 1:16, 2:32, 3:64, 4:128, 5:256, 6:512, 7:1024
+% MSL textr: 1:16, 2:32, 3:64, 4:128, 5:256, 6:512, 7:1024
+% MSL imgr: 1:16, 2:32, 3:64, 4:128, 5:256, 6:512, 7:1024
+% MSL vqa: 1:32, 2:64, 3:128, 4:256, 5:512, 6:1024, 7:2048

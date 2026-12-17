@@ -1,0 +1,5 @@
+experiment: E1.7
+batch_size: 1
+flops: torch.utils.flop_counter
+latency: median of 50 runs after 10 warm-up; GPU shared with other jobs; CPU 4 threads
+gpu: NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition

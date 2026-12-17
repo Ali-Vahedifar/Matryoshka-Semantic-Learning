@@ -1,0 +1,146 @@
+experiment: E1.3
+snr_db: 6.0
+patterns:
+- iid
+- burst
+- tail
+- first
+draws: 10
+sources:
+  SSCC_textc:
+    metrics: results/robustness/raw/SSCC_textc/metrics.json
+    log: results/robustness/raw/SSCC_textc/run.log
+    checkpoint:
+    - runs/sscc/sscc_textc.json
+    - runs/sscc_s1/sscc_textc.json
+    - runs/sscc_s2/sscc_textc.json
+    - runs/sscc_s3/sscc_textc.json
+    - runs/sscc_s4/sscc_textc.json
+    - runs/sscc_s5/sscc_textc.json
+    - runs/sscc_s6/sscc_textc.json
+    - runs/sscc_s7/sscc_textc.json
+    - runs/sscc_s8/sscc_textc.json
+    - runs/sscc_s9/sscc_textc.json
+    gpu_hours: 0.0007618100002959923
+  SSCC_msa:
+    metrics: results/robustness/raw/SSCC_msa/metrics.json
+    log: results/robustness/raw/SSCC_msa/run.log
+    checkpoint:
+    - runs/sscc/sscc_msa.json
+    - runs/sscc_s1/sscc_msa.json
+    - runs/sscc_s2/sscc_msa.json
+    - runs/sscc_s3/sscc_msa.json
+    - runs/sscc_s4/sscc_msa.json
+    - runs/sscc_s5/sscc_msa.json
+    - runs/sscc_s6/sscc_msa.json
+    - runs/sscc_s7/sscc_msa.json
+    - runs/sscc_s8/sscc_msa.json
+    - runs/sscc_s9/sscc_msa.json
+    gpu_hours: 0.0007621898805653607
+  SSCC_imgc:
+    metrics: results/robustness/raw/SSCC_imgc/metrics.json
+    log: results/robustness/raw/SSCC_imgc/run.log
+    checkpoint:
+    - runs/sscc/sscc_imgc.json
+    - runs/sscc_s1/sscc_imgc.json
+    - runs/sscc_s2/sscc_imgc.json
+    - runs/sscc_s3/sscc_imgc.json
+    - runs/sscc_s4/sscc_imgc.json
+    - runs/sscc_s5/sscc_imgc.json
+    - runs/sscc_s6/sscc_imgc.json
+    - runs/sscc_s7/sscc_imgc.json
+    - runs/sscc_s8/sscc_imgc.json
+    - runs/sscc_s9/sscc_imgc.json
+    gpu_hours: 0.000762232553075861
+  SSCC_textr:
+    metrics: results/robustness/raw/SSCC_textr/metrics.json
+    log: results/robustness/raw/SSCC_textr/run.log
+    checkpoint:
+    - runs/sscc/sscc_textr.json
+    gpu_hours: 0.0007622744418956615
+  SSCC_imgr:
+    metrics: results/robustness/raw/SSCC_imgr/metrics.json
+    log: results/robustness/raw/SSCC_imgr/run.log
+    checkpoint:
+    - runs/sscc/sscc_imgr.json
+    - runs/sscc_s1/sscc_imgr.json
+    - runs/sscc_s2/sscc_imgr.json
+    gpu_hours: 0.0007622989791410941
+  SSCC_vqa:
+    metrics: results/robustness/raw/SSCC_vqa/metrics.json
+    log: results/robustness/raw/SSCC_vqa/run.log
+    checkpoint:
+    - runs/sscc/sscc_vqa.json
+    - runs/sscc_s1/sscc_vqa.json
+    - runs/sscc_s2/sscc_vqa.json
+    gpu_hours: 0.0007623277770148384
+  MU-SC_vqa:
+    metrics: results/robustness/raw/MU-SC_vqa/metrics.json
+    log: results/robustness/raw/MU-SC_vqa/run.log
+    checkpoint: runs/musc/musc_vqa/best.pt
+    gpu_hours: 0.9592715176608827
+  VQ-VAE-SC_imgc:
+    metrics: results/robustness/raw/VQ-VAE-SC_imgc/metrics.json
+    log: results/robustness/raw/VQ-VAE-SC_imgc/run.log
+    checkpoint: runs/vqvae/vqvae_imgc/best.pt
+    gpu_hours: 0.05612827512953016
+  VQ-VAE-SC_imgr:
+    metrics: results/robustness/raw/VQ-VAE-SC_imgr/metrics.json
+    log: results/robustness/raw/VQ-VAE-SC_imgr/run.log
+    checkpoint: runs/vqvae/vqvae_imgr/best.pt
+    gpu_hours: 0.10312644289599525
+  U-DeepSC_textc:
+    metrics: results/robustness/raw/U-DeepSC_textc/metrics.json
+    log: results/robustness/raw/U-DeepSC_textc/run.log
+    checkpoint: runs/udeepsc/udeepsc_textc/best.pt
+    gpu_hours: 0.004267217053307427
+  U-DeepSC_msa:
+    metrics: results/robustness/raw/U-DeepSC_msa/metrics.json
+    log: results/robustness/raw/U-DeepSC_msa/run.log
+    checkpoint: runs/udeepsc/udeepsc_msa/best.pt
+    gpu_hours: 0.09645073725117577
+  U-DeepSC_imgc:
+    metrics: results/robustness/raw/U-DeepSC_imgc/metrics.json
+    log: results/robustness/raw/U-DeepSC_imgc/run.log
+    checkpoint: runs/udeepsc/udeepsc_imgc/best.pt
+    gpu_hours: 0.044512675139639114
+  U-DeepSC_imgr:
+    metrics: results/robustness/raw/U-DeepSC_imgr/metrics.json
+    log: results/robustness/raw/U-DeepSC_imgr/run.log
+    checkpoint: runs/udeepsc/udeepsc_imgr/best.pt
+    gpu_hours: 0.3661056928502189
+  U-DeepSC_vqa:
+    metrics: results/robustness/raw/U-DeepSC_vqa/metrics.json
+    log: results/robustness/raw/U-DeepSC_vqa/run.log
+    checkpoint: runs/udeepsc/udeepsc_vqa/best.pt
+    gpu_hours: 1.1803280990653569
+  MSL_textc:
+    metrics: results/robustness/raw/MSL_textc/metrics.json
+    log: results/robustness/raw/MSL_textc/run.log
+    checkpoint: runs/msl/msl_textc/best.pt
+    gpu_hours: 0.012557395431730482
+  MSL_msa:
+    metrics: results/robustness/raw/MSL_msa/metrics.json
+    log: results/robustness/raw/MSL_msa/run.log
+    checkpoint: runs/msl/msl_msa/best.pt
+    gpu_hours: 0.457040576338768
+  MSL_imgc:
+    metrics: results/robustness/raw/MSL_imgc/metrics.json
+    log: results/robustness/raw/MSL_imgc/run.log
+    checkpoint: runs/msl/msl_imgc/best.pt
+    gpu_hours: 0.07370151314470504
+  MSL_textr:
+    metrics: results/robustness/raw/MSL_textr/metrics.json
+    log: results/robustness/raw/MSL_textr/run.log
+    checkpoint: runs/msl/msl_textr/best.pt
+    gpu_hours: 0.6696789830260806
+  MSL_imgr:
+    metrics: results/robustness/raw/MSL_imgr/metrics.json
+    log: results/robustness/raw/MSL_imgr/run.log
+    checkpoint: runs/msl/msl_imgr/best.pt
+    gpu_hours: 0.1351111016670863
+  MSL_vqa:
+    metrics: results/robustness/raw/MSL_vqa/metrics.json
+    log: results/robustness/raw/MSL_vqa/run.log
+    checkpoint: runs/msl/msl_vqa/best.pt
+    gpu_hours: 1.8722669396797815

@@ -1,0 +1,279 @@
+{
+ "SSCC": {
+  "textc": {
+   "low": 0.4908256530761719,
+   "low_sd": 0.0,
+   "high": 0.81456418633461,
+   "high_sd": 0.005270513969534091,
+   "n": 10,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 2048
+  },
+  "msa": {
+   "low": 0.6028068572282791,
+   "low_sd": 0.08127594520087449,
+   "high": 0.8292240083217621,
+   "high_sd": 0.008949962694805802,
+   "n": 10,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 1048576
+  },
+  "imgc": {
+   "low": 0.09999999403953552,
+   "low_sd": 0.0,
+   "high": 0.9217399775981903,
+   "high_sd": 0.0024748557423970446,
+   "n": 10,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 16384
+  },
+  "textr": {
+   "low": 0.0,
+   "low_sd": null,
+   "high": 1.0,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 2048
+  },
+  "imgr": {
+   "low": 12.50162124633789,
+   "low_sd": 0.0,
+   "high": 36.15415573120117,
+   "high_sd": 0.0,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 16384
+  },
+  "vqa": {
+   "low": 0.2395000159740448,
+   "low_sd": 0.0,
+   "high": 0.4990000327428182,
+   "high_sd": 0.0006137893607475659,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "channel_uses": 65536
+  }
+ },
+ "DeepSC": {
+  "textr": {
+   "low": 0.1266504680510311,
+   "low_sd": 0.004316087270087394,
+   "high": 0.7571318831193452,
+   "high_sd": 0.025826174212699973,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 30,
+   "channel_uses": 256,
+   "gpu_hours": 0.89303
+  }
+ },
+ "MU-SC": {
+  "vqa": {
+   "low": 0.3306627850614083,
+   "low_sd": 0.0012582892179582152,
+   "high": 0.39859765696986643,
+   "high_sd": 0.0013684951482925017,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 12,
+   "channel_uses": 16,
+   "gpu_hours": 4.52647
+  }
+ },
+ "VQ-VAE-SC": {
+  "imgc": {
+   "low": 0.1,
+   "low_sd": 0.0,
+   "high": 0.86362,
+   "high_sd": 0.0021243561115991995,
+   "n": 10,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 200,
+   "channel_uses": 512,
+   "gpu_hours": 1.04499
+  },
+  "imgr": {
+   "low": 11.40963730875651,
+   "low_sd": 0.24551571874525427,
+   "high": 22.040443161010742,
+   "high_sd": 0.08018239431794237,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 200,
+   "channel_uses": 512,
+   "gpu_hours": 1.04605
+  }
+ },
+ "U-DeepSC": {
+  "textc": {
+   "low": 0.7280963341577338,
+   "low_sd": 0.09129677816223838,
+   "high": 0.7364678934079791,
+   "high_sd": 0.0958189314547541,
+   "n": 10,
+   "n_diverged": 2,
+   "diverged": [
+    0.5091743135671003,
+    0.6146789018167268
+   ],
+   "ok_low": 0.7692087202443989,
+   "ok_low_sd": 0.01450262241992099,
+   "ok_high": 0.7801032148369955,
+   "ok_high_sd": 0.011365037280895919,
+   "epoch": 40,
+   "channel_uses": 8,
+   "gpu_hours": 1.11541
+  },
+  "msa": {
+   "low": 0.7908582263045056,
+   "low_sd": 0.059361602333552484,
+   "high": 0.8127357315162549,
+   "high_sd": 0.06650892516208078,
+   "n": 10,
+   "n_diverged": 1,
+   "diverged": [
+    0.6237037862465346
+   ],
+   "ok_low": 0.8095925683862183,
+   "ok_low_sd": 0.003974872534823748,
+   "ok_high": 0.8337392809906683,
+   "ok_high_sd": 0.0036659921707096256,
+   "epoch": 90,
+   "channel_uses": 24,
+   "gpu_hours": 1.50663
+  },
+  "imgc": {
+   "low": 0.34897,
+   "low_sd": 0.05572206923652423,
+   "high": 0.44004,
+   "high_sd": 0.07691519427987628,
+   "n": 10,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 180,
+   "channel_uses": 8,
+   "gpu_hours": 1.69535
+  },
+  "textr": {
+   "low": 0.1613350266062624,
+   "low_sd": 0.009434677378940439,
+   "high": 0.9994614804571905,
+   "high_sd": 0.0006434359437948752,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 30,
+   "channel_uses": 256,
+   "gpu_hours": 2.81144
+  },
+  "imgr": {
+   "low": 19.00784898173014,
+   "low_sd": 0.02437878802506641,
+   "high": 24.465270912679035,
+   "high_sd": 0.10690623297044811,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 200,
+   "channel_uses": 512,
+   "gpu_hours": 13.53384
+  },
+  "vqa": {
+   "low": 0.3061225128592947,
+   "low_sd": 0.005304384441794311,
+   "high": 0.3227603790465042,
+   "high_sd": 0.003901852091526478,
+   "n": 3,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 12,
+   "channel_uses": 16,
+   "gpu_hours": 4.22237
+  }
+ },
+ "MSL (ours)": {
+  "textc": {
+   "low": 0.8027522995931293,
+   "low_sd": null,
+   "high": 0.803899083115639,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 10,
+   "channel_uses": 1024,
+   "gpu_hours": 0.70421
+  },
+  "msa": {
+   "low": 0.8335343457823993,
+   "low_sd": null,
+   "high": 0.837477967792326,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 10,
+   "channel_uses": 768,
+   "gpu_hours": 4.39218
+  },
+  "imgc": {
+   "low": 0.9363,
+   "low_sd": null,
+   "high": 0.9385,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 180,
+   "channel_uses": 1024,
+   "gpu_hours": 2.56745
+  },
+  "textr": {
+   "low": 0.4821137548174814,
+   "low_sd": null,
+   "high": 0.6397607898647872,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 30,
+   "channel_uses": 1024,
+   "gpu_hours": 7.35988
+  },
+  "imgr": {
+   "low": 19.281595520019533,
+   "low_sd": null,
+   "high": 20.012180154418946,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 200,
+   "channel_uses": 1024,
+   "gpu_hours": 4.71199
+  },
+  "vqa": {
+   "low": 0.45281576830893755,
+   "low_sd": null,
+   "high": 0.46186524741351603,
+   "high_sd": null,
+   "n": 1,
+   "n_diverged": 0,
+   "diverged": [],
+   "epoch": 12,
+   "channel_uses": 2048,
+   "gpu_hours": 4.53472
+  }
+ }
+}

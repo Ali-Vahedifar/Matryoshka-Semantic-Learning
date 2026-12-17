@@ -1,0 +1,37 @@
+experiment: E1.6
+snrs:
+- 6.0
+- 12.0
+levels: 0..7
+draws: 10
+sources:
+  MSL_textc:
+    metrics: results/robustness/raw/MSL_textc/metrics.json
+    log: results/robustness/raw/MSL_textc/run.log
+    checkpoint: runs/msl/msl_textc/best.pt
+    gpu_hours: 0.012557395431730482
+  MSL_msa:
+    metrics: results/robustness/raw/MSL_msa/metrics.json
+    log: results/robustness/raw/MSL_msa/run.log
+    checkpoint: runs/msl/msl_msa/best.pt
+    gpu_hours: 0.457040576338768
+  MSL_imgc:
+    metrics: results/robustness/raw/MSL_imgc/metrics.json
+    log: results/robustness/raw/MSL_imgc/run.log
+    checkpoint: runs/msl/msl_imgc/best.pt
+    gpu_hours: 0.07370151314470504
+  MSL_textr:
+    metrics: results/robustness/raw/MSL_textr/metrics.json
+    log: results/robustness/raw/MSL_textr/run.log
+    checkpoint: runs/msl/msl_textr/best.pt
+    gpu_hours: 0.6696789830260806
+  MSL_imgr:
+    metrics: results/robustness/raw/MSL_imgr/metrics.json
+    log: results/robustness/raw/MSL_imgr/run.log
+    checkpoint: runs/msl/msl_imgr/best.pt
+    gpu_hours: 0.1351111016670863
+  MSL_vqa:
+    metrics: results/robustness/raw/MSL_vqa/metrics.json
+    log: results/robustness/raw/MSL_vqa/run.log
+    checkpoint: runs/msl/msl_vqa/best.pt
+    gpu_hours: 1.8722669396797815

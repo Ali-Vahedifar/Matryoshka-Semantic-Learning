@@ -1,0 +1,1 @@
+Reconstructions of four CIFAR-10 test images (the first airplane, automobile, bird and cat) by MSL (full message, 1,024 channel uses), U-DeepSC (512) and VQ-VAE-SC (512, coded) under AWGN at 12 dB and at 6 dB with half of the message erased (one draw, seed 2026), with each image's PSNR underneath.

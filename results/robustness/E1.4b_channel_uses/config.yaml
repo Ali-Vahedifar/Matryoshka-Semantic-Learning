@@ -1,0 +1,35 @@
+experiment: E1.4b_channel_uses
+device: cpu
+what: model.channel_uses() of each model; no evaluation
+sources:
+  MSL:
+    textc: runs/msl/msl_textc/best.pt
+    msa: runs/msl/msl_msa/best.pt
+    imgc: runs/msl/msl_imgc/best.pt
+    textr: runs/msl/msl_textr/best.pt
+    imgr: runs/msl/msl_imgr/best.pt
+    vqa: runs/msl/msl_vqa/best.pt
+  DeepSC:
+    textr: architecture only (checkpoint missing), Europarl data
+  MU-SC:
+    vqa: runs/musc/musc_vqa/best.pt
+  VQ-VAE-SC:
+    imgc: runs/vqvae/vqvae_imgc/best.pt
+    imgr: runs/vqvae/vqvae_imgr/best.pt
+  U-DeepSC:
+    textc: runs/udeepsc/udeepsc_textc/best.pt
+    msa: runs/udeepsc/udeepsc_msa/best.pt
+    imgc: runs/udeepsc/udeepsc_imgc/best.pt
+    textr: architecture only (checkpoint missing), Europarl data
+    imgr: runs/udeepsc/udeepsc_imgr/best.pt
+    vqa: runs/udeepsc/udeepsc_vqa/best.pt
+  SSCC:
+    textc: results/robustness/raw/SSCC_textc/metrics.json
+    msa: results/robustness/raw/SSCC_msa/metrics.json
+    imgc: results/robustness/raw/SSCC_imgc/metrics.json
+    textr: results/robustness/raw/SSCC_textr/metrics.json
+    imgr: results/robustness/raw/SSCC_imgr/metrics.json
+    vqa: results/robustness/raw/SSCC_vqa/metrics.json
+env:
+  torch: 2.8.0+cu128
+  gpu: cpu

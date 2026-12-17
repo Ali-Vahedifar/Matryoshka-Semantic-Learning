@@ -1,0 +1,1 @@
+fig_retention_vs_eps.pdf: Retention (score under erasure divided by the score with every segment delivered: accuracy, BLEU, or PSNR in dB) versus erasure probability at 6 dB SNR, MSL segments i.i.d. and baselines in 8 equal blocks; the dotted line marks MSL's training erasure rate 0.2.

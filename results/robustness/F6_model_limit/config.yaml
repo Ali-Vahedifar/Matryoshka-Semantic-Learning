@@ -1,0 +1,6 @@
+figure: F6
+source:
+- results/robustness/T5.0_noiseless/metrics.json
+- results/robustness/raw
+noiseless_snr_db: 200
+draws: 10

@@ -1,0 +1,9 @@
+figure: F2
+source: results/robustness/raw/<method>_<task>/metrics.json
+snrs_db:
+- 12
+- -4
+draws: 10
+missing:
+- DeepSC text rec.
+- U-DeepSC text rec.

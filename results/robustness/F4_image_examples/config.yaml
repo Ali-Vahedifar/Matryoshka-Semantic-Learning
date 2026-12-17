@@ -1,0 +1,27 @@
+figure: F4
+checkpoints:
+  MSL: runs/msl/msl_imgr/best.pt
+  U-DeepSC: runs/udeepsc/udeepsc_imgr/best.pt
+  VQ-VAE-SC: runs/vqvae/vqvae_imgr/best.pt
+device: cpu
+seed: 2026
+test_indices:
+- 3
+- 6
+- 25
+- 0
+conditions:
+  12 dB:
+    kind: awgn
+    snr: 12.0
+    channel: awgn
+    pattern: null
+    p: 0.0
+  6 dB, half lost:
+    kind: erase
+    snr: 6.0
+    channel: awgn
+    pattern: iid
+    p: 0.5
+draws: 1
+note: one illustrative draw; the averaged numbers are in E1.8 / F5
