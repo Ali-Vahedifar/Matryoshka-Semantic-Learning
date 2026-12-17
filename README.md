@@ -2,7 +2,7 @@
 
 **One embedding. Any channel. Send only as much as the task needs.**
 
-Code for the paper *Matryoshka Semantic Learning: Goal-Oriented Wireless Communication*. Coded by **Ali Vahedi**.
+Code for the paper *Matryoshka Semantic Learning: Goal-Oriented Wireless Communication*.
 
 Most semantic communication systems pick a message size and hope the channel cooperates. MSL doesn't pick. It nests small messages inside bigger ones, like Russian dolls. The first few symbols already carry a usable answer, and every extra segment sharpens it. Lose some on the way and the receiver restores what it can from the rest.
 
@@ -79,7 +79,5 @@ The baselines stand on other people's work: [U-DeepSC](https://github.com/zhang-
 ## Cite
 
 ```bibtex
-@misc{msl,
-  title = {Matryoshka Semantic Learning: Goal-Oriented Wireless Communication}
-}
+
 ```
