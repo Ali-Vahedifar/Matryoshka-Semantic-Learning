@@ -79,5 +79,13 @@ The baselines stand on other people's work: [U-DeepSC](https://github.com/zhang-
 ## Cite
 
 ```bibtex
-
+@misc{vahedifar2026matryoshkasemanticlearninggoaloriented,
+      title={Matryoshka Semantic Learning: Goal-Oriented Wireless Communication}, 
+      author={Mohammad Ali Vahedifar and Georgios Kokkinis and Qi Zhang},
+      year={2026},
+      eprint={2612.29112},
+      archivePrefix={arXiv},
+      primaryClass={eess.SY},
+      url={https://arxiv.org/abs/2612.29112}, 
+}
 ```
